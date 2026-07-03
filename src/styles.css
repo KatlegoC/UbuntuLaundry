@@ -1,13 +1,13 @@
 /* Angular Material theme is imported in angular.json */
 
-/* Color scheme matching the flyer: light purple, pink, teal, yellow */
+/* Color scheme: green theme */
 :root {
-  --primary-purple: #B19CD9;      /* Light purple (main brand color) */
-  --dark-purple: #8B6FA8;         /* Darker purple for contrast */
-  --pink: #FFB6C1;                /* Light pink (accent) */
-  --bright-pink: #FF69B4;         /* Brighter pink for buttons */
-  --teal: #4ECDC4;                /* Teal accent */
-  --yellow: #FFD700;              /* Yellow accent */
+  --primary-purple: #66BB6A;      /* Light green (main brand color) */
+  --dark-purple: #43A047;         /* Darker green for contrast */
+  --pink: #81C784;                /* Light green (accent) */
+  --bright-pink: #4CAF50;         /* Bright green for buttons */
+  --teal: #26A69A;                /* Teal-green accent */
+  --yellow: #9CCC65;              /* Lime green accent */
   --warn-color: #f44336;
 }
 
@@ -291,7 +291,7 @@ body {
 .hero-button:hover {
   transform: translateY(-3px);
   box-shadow: 0 6px 16px rgba(0,0,0,0.35);
-  background: #ff1493;
+  background: #388E3C;
 }
 
 .whatsapp-button {
@@ -346,7 +346,7 @@ body {
   padding: 30px;
   background: white;
   border-radius: 20px;
-  box-shadow: 0 4px 15px rgba(177, 156, 217, 0.1);
+  box-shadow: 0 4px 15px rgba(102, 187, 106, 0.1);
   transition: all 0.4s ease;
   position: relative;
   overflow: hidden;
@@ -377,7 +377,7 @@ body {
 
 .service-feature:hover {
   transform: translateY(-5px);
-  box-shadow: 0 8px 25px rgba(177, 156, 217, 0.2);
+  box-shadow: 0 8px 25px rgba(102, 187, 106, 0.2);
 }
 
 .service-feature:nth-child(1)::before {
@@ -424,7 +424,7 @@ body {
 }
 
 .service-feature:nth-child(1) .service-icon-modern {
-  background: linear-gradient(135deg, rgba(255, 182, 193, 0.3), rgba(255, 182, 193, 0.1));
+  background: linear-gradient(135deg, rgba(129, 199, 132, 0.3), rgba(129, 199, 132, 0.1));
 }
 
 .service-feature:nth-child(2) .service-icon-modern {
@@ -436,11 +436,11 @@ body {
 }
 
 .service-feature:nth-child(4) .service-icon-modern {
-  background: linear-gradient(135deg, rgba(177, 156, 217, 0.3), rgba(177, 156, 217, 0.1));
+  background: linear-gradient(135deg, rgba(102, 187, 106, 0.3), rgba(102, 187, 106, 0.1));
 }
 
 .service-feature:nth-child(5) .service-icon-modern {
-  background: linear-gradient(135deg, rgba(255, 105, 180, 0.3), rgba(255, 105, 180, 0.1));
+  background: linear-gradient(135deg, rgba(76, 175, 80, 0.3), rgba(76, 175, 80, 0.1));
 }
 
 .service-feature:nth-child(6) .service-icon-modern {
@@ -448,7 +448,7 @@ body {
 }
 
 .service-feature:nth-child(7) .service-icon-modern {
-  background: linear-gradient(135deg, rgba(177, 156, 217, 0.3), rgba(177, 156, 217, 0.1));
+  background: linear-gradient(135deg, rgba(102, 187, 106, 0.3), rgba(102, 187, 106, 0.1));
 }
 
 .service-feature:hover .service-icon-modern {
@@ -462,13 +462,13 @@ body {
   color: var(--primary-purple);
 }
 
-.service-feature:nth-child(1) .service-icon-modern mat-icon { color: #e91e63; }
-.service-feature:nth-child(2) .service-icon-modern mat-icon { color: #009688; }
-.service-feature:nth-child(3) .service-icon-modern mat-icon { color: #ff9800; }
-.service-feature:nth-child(4) .service-icon-modern mat-icon { color: #8B6FA8; }
-.service-feature:nth-child(5) .service-icon-modern mat-icon { color: #ff1493; }
-.service-feature:nth-child(6) .service-icon-modern mat-icon { color: #009688; }
-.service-feature:nth-child(7) .service-icon-modern mat-icon { color: #8B6FA8; }
+.service-feature:nth-child(1) .service-icon-modern mat-icon { color: #66BB6A; }
+.service-feature:nth-child(2) .service-icon-modern mat-icon { color: #26A69A; }
+.service-feature:nth-child(3) .service-icon-modern mat-icon { color: #9CCC65; }
+.service-feature:nth-child(4) .service-icon-modern mat-icon { color: #43A047; }
+.service-feature:nth-child(5) .service-icon-modern mat-icon { color: #4CAF50; }
+.service-feature:nth-child(6) .service-icon-modern mat-icon { color: #26A69A; }
+.service-feature:nth-child(7) .service-icon-modern mat-icon { color: #43A047; }
 
 .service-info {
   flex: 1;
@@ -517,7 +517,7 @@ body {
   background: white;
   border-radius: 12px;
   padding: 0;
-  box-shadow: 0 2px 8px rgba(177, 156, 217, 0.1);
+  box-shadow: 0 2px 8px rgba(102, 187, 106, 0.1);
   overflow: hidden;
 }
 
@@ -526,7 +526,7 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 20px 30px;
-  border-bottom: 1px solid rgba(177, 156, 217, 0.15);
+  border-bottom: 1px solid rgba(102, 187, 106, 0.15);
   transition: all 0.3s ease;
 }
 
@@ -535,7 +535,7 @@ body {
 }
 
 .pricing-item:hover {
-  background: linear-gradient(90deg, rgba(255, 182, 193, 0.05), rgba(177, 156, 217, 0.05));
+  background: linear-gradient(90deg, rgba(129, 199, 132, 0.05), rgba(102, 187, 106, 0.05));
   padding-left: 35px;
   padding-right: 35px;
 }
@@ -563,9 +563,9 @@ body {
   max-width: 600px;
   margin: 40px auto;
   padding: 30px;
-  background: linear-gradient(135deg, white, #faf5ff);
+  background: linear-gradient(135deg, white, #f1f8f4);
   border-radius: 12px;
-  box-shadow: 0 4px 16px rgba(177, 156, 217, 0.2);
+  box-shadow: 0 4px 16px rgba(102, 187, 106, 0.2);
   border: 2px solid var(--primary-purple);
 }
 
